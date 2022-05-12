@@ -11,3 +11,9 @@ Linear Regression on Boston Housing Dataset Example - https://towardsdatascience
 
 Boston Housing with Linear Regression Example NO. 2 - https://www.kaggle.com/code/henriqueyamahata/boston-housing-with-linear-regression/notebook
 
+Linear Regression in Python - https://github.com/chatkausik/Linear-Regression-using-Boston-Housing-data-set/blob/master/Mini_Project_Linear_Regression.ipynb
+
+How To Make Histogram in Python with Pandas and Seaborn? - https://cmdlinetips.com/2019/02/how-to-make-histogram-in-python-with-pandas-and-seaborn/
+
+
+
