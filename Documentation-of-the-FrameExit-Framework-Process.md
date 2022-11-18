@@ -46,5 +46,4 @@ Yields the error as follows;
 
 `FileNotFoundError: [Errno 2] No such file or directory: 'data/activitynet/split_val_v1.3.txt'`
 
-The source for solution was located here; https://github.com/Qualcomm-AI-research/FrameExit/issues/4
-
+The source for the solution was located here; https://github.com/Qualcomm-AI-research/FrameExit/issues/4
