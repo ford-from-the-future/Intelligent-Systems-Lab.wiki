@@ -39,3 +39,12 @@ Found this at this source; https://github.com/pytorch/pytorch/issues/12525
 `FileNotFoundError: [Errno 2] No such file or directory: 'data/activitynet/split_val_v1.3.txt'`
 
 The above error was solved by redownloading the GitHub repo via Git instead of a zip file.
+
+`python3.9 Downloads/FrameExit/inference.py Downloads/FrameExit/config/activitynet_inference_2d.yml --data.path_frame Downloads/FrameExit/config --checkpoint.init Downloads/FrameExit/resources/checkpoints`
+
+Yields the error as follows;
+
+`FileNotFoundError: [Errno 2] No such file or directory: 'data/activitynet/split_val_v1.3.txt'`
+
+The source for solution was located here; https://github.com/Qualcomm-AI-research/FrameExit/issues/4
+
