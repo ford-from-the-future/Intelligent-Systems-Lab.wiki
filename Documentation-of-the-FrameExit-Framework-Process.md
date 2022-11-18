@@ -51,3 +51,15 @@ Yields the error as follows;
 `FileNotFoundError: [Errno 2] No such file or directory: 'data/activitynet/split_val_v1.3.txt'`
 
 The source for the solution was located here; https://github.com/Qualcomm-AI-research/FrameExit/issues/4
+
+# Process of Using FFmpeg
+
+Start by downloading FFmpeg for your system; https://ffmpeg.org/download.html
+
+Download a video, I used a God of War video from YouTube via Y2Mate; https://en.y2mate.is/110/
+
+I used this command to download every single frame from that video
+
+`ffmpeg -i godofwar2018.mp4 -r 1/1 $ahhh%03d.bmp`
+
+This can only be done if you first navigate to the directory where you downloaded the frames.
