@@ -1,5 +1,9 @@
 # What Is the FRAMEEXIT Framework?
 
+![Breakdown of Method for FrameExit Framework](https://github.com/Qualcomm-AI-research/FrameExit)
+
+The goal of the work is to achieve efficient action recognition in videos. The FrameExit framework adjusts the amount of computation based on the difficulty of the input, which can significantly reduce the computational requirements. More specifically, FrameExit is an efficient video recognition model that performs automatic early exiting by adjusting the computational budget on a per-video basis. This can significantly reduce the computational requirements when processing a video.
+
 # Resources
 * FrameExit: Conditional Early Exiting for Efficient Video Recognition: https://www.qualcomm.com/research/artificial-intelligence/ai-research/papers-with-code/paper-1
 * FrameExit GitHub Repo: https://github.com/Qualcomm-AI-research/FrameExit
