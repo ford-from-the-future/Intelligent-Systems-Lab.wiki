@@ -25,5 +25,7 @@ Computational Linear Algebra for Coders - https://github.com/fastai/numerical-li
 
 Mathematics for Machine Learning - https://mml-book.github.io/book/mml-book.pdf
 
+FFmpeg: https://ffmpeg.org/download.html
+
 
 
